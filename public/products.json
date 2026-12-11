@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Наушники Air Studio",
+    "category": "audio",
+    "price": 7490,
+    "description": "Беспроводной звук и мягкие амбушюры. До 40 часов музыки.",
+    "isAvailable": true,
+    "image": "images/product-1-480.webp",
+    "rating": 4.7
+  },
+  {
+    "id": 2,
+    "title": "Клавиатура Type 75",
+    "category": "work",
+    "price": 5990,
+    "description": "Компактная механическая клавиатура для сосредоточенной работы.",
+    "isAvailable": true,
+    "image": "images/product-2-480.webp",
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "title": "Мышь Point",
+    "category": "work",
+    "price": 2490,
+    "description": "Точный сенсор и удобная форма для повседневных задач.",
+    "isAvailable": true,
+    "image": "images/product-3-480.webp",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "title": "Колонка Sound Mini",
+    "category": "audio",
+    "price": 3990,
+    "description": "Компактная Bluetooth-колонка с насыщенным звучанием.",
+    "isAvailable": true,
+    "image": "images/product-4-480.webp",
+    "rating": 4.9
+  },
+  {
+    "id": 5,
+    "title": "Лампа Focus",
+    "category": "desk",
+    "price": 3490,
+    "description": "Мягкое освещение рабочего места с регулировкой яркости.",
+    "isAvailable": true,
+    "image": "images/product-5-480.webp",
+    "rating": 4.7
+  },
+  {
+    "id": 6,
+    "title": "Подставка Rise",
+    "category": "desk",
+    "price": 2990,
+    "description": "Устойчивая алюминиевая подставка для ноутбука.",
+    "isAvailable": true,
+    "image": "images/product-6-480.webp",
+    "rating": 4.9
+  },
+  {
+    "id": 7,
+    "title": "USB-хаб Connect",
+    "category": "work",
+    "price": 1990,
+    "description": "Четыре порта для периферии в компактном корпусе.",
+    "isAvailable": true,
+    "image": "images/product-7-480.webp",
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "title": "Коврик Desk Pad",
+    "category": "desk",
+    "price": 1490,
+    "description": "Большая рабочая поверхность с нескользящей основой.",
+    "isAvailable": true,
+    "image": "images/product-8-480.webp",
+    "rating": 4.9
+  },
+  {
+    "id": 9,
+    "title": "Наушники Air Lite",
+    "category": "audio",
+    "price": 4490,
+    "description": "Лёгкая модель для прогулок и звонков.",
+    "isAvailable": false,
+    "image": "images/product-9-480.webp",
+    "rating": 4.7
+  }
+]
